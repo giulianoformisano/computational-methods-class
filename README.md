@@ -2,7 +2,7 @@
 
 This repository contains coding notebooks and data for the UZH course in Computational Methods.
 
-Each weekly folder has the notebook for that week. Datasets come from the data folder or Hugging Face. The notebooks load all data automatically, so there's no need to download or upload anything.
+Each weekly folder has the notebook for that week. Datasets come from the data folder or Hugging Face. The notebooks load all data automatically, so there is no need to download or upload anything.
 
 <b> How to start? </b>
 <br><br>
