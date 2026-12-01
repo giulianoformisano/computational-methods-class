@@ -11,4 +11,4 @@ Each weekly folder has the notebook for that week. Datasets come from the data f
 
 For example (for class 1), simply open: "colab.research.google.com/github/giulianoformisano/computational-methods-class/blob/main/01_Pandas.ipynb" <br>
 
-2- Click "File" → "Save a copy in Drive" before you start. The version you open from here won’t be saved.
+2- In Google Colab, click "File" → "Save a copy in Drive" before you start. The version you open from here won’t be saved.
