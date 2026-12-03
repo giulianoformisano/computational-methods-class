@@ -1,7 +1,7 @@
 ## Computational Methods
 
 This repository contains coding notebooks and scripts for the UZH course in Computational Methods. 
-Each weekly folder has the material for that week. Classes 1 to 9 use Python notebooks. Classes 10 and 11 use R scripts. Datasets come from the data folder or Hugging Face. 
+Classes 1 to 9 use Python notebooks. Classes 10 and 11 use R scripts. Datasets come from the data folder or Hugging Face. 
 The notebooks load all data automatically, so there is no need to download or upload anything. The R scripts simulate their own data, so they need no data files either.
 
 ## Python notebooks (all classes except 10 and 11)
