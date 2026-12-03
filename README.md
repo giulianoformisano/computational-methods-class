@@ -7,9 +7,7 @@ The notebooks load all data automatically, so there is no need to download or up
 ## Python notebooks (all classes except 10 and 11)
 
 1. Open a notebook in Google Colab by adding its GitHub path after this URL: `colab.research.google.com/github/giulianoformisano/computational-methods-class/blob/main/`
-<br>
 For example, for class 1, open: `colab.research.google.com/github/giulianoformisano/computational-methods-class/blob/main/01_Pandas.ipynb`
-<br>
 3. In Google Colab, click "File" → "Save a copy in Drive" before you start. The version you open from here won't be saved.
 
 ## R scripts (classes 10 and 11)
